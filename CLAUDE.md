@@ -35,3 +35,6 @@ escribe.
 - **La franja horaria de entrega no se promete en marketing**: el sitio dice 30
   minutos y el checkout da franjas de cuatro horas. «Desde el día siguiente» es
   lo único seguro hasta que se decida (pendiente 4 de `TRASPASO.md`).
+
+## Estilo de respuesta
+Aplica siempre la skill `i-have-adhd` (`.claude/skills/i-have-adhd/SKILL.md`) a todas las respuestas, desde el primer mensaje, hasta que el usuario diga "stop adhd mode".
